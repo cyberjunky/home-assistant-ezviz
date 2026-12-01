@@ -8,7 +8,7 @@ license = { text = "Apache-2.0" }
 [dependency-groups]
 test = [
     "pytest-homeassistant==2026.11.2",
-    "pyezvizapi==2.8.0",
+    "pyezvizapi==2.6.0",
     # camera, stream and ffmpeg dependencies of the ezviz integration
     "av==19.0.0",
     "ha-ffmpeg==3.2.2",
