@@ -10,7 +10,7 @@ EZVIZ config entry, devices and entities keep working.
 
 ## What's different from the built-in integration
 
-- **pyezvizapi 2.6.0**, the version Home Assistant itself moves to from 2026.12, with its fixes since 1.0.5.0.
+- **pyezvizapi 2.6.0**, the version Home Assistant's own EZVIZ integration moved to in its development branch, with its fixes since 1.0.5.0.
 - **`ezviz.save_clip`**: saves the recording of an event from the camera's own
   storage (an SD card, or built in on battery cameras) as an MP4. EZVIZ keeps an
   event's video on the camera, not in its cloud (unless you have CloudPlay); the
