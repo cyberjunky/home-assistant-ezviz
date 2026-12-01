@@ -1,0 +1,29 @@
+{
+  "domain": "ezviz",
+  "name": "EZVIZ",
+  "categories": [
+    "security_safety.cameras"
+  ],
+  "codeowners": [
+    "@cyberjunky"
+  ],
+  "config_flow": true,
+  "connectivity": [
+    "cloud",
+    "network"
+  ],
+  "dependencies": [
+    "ffmpeg"
+  ],
+  "documentation": "https://github.com/cyberjunky/home-assistant-ezviz",
+  "iot_class": "cloud_polling",
+  "issue_tracker": "https://github.com/cyberjunky/home-assistant-ezviz/issues",
+  "loggers": [
+    "paho_mqtt",
+    "pyezvizapi"
+  ],
+  "requirements": [
+    "pyezvizapi==2.8.0"
+  ],
+  "version": "2026.11.0"
+}

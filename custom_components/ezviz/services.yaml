@@ -1,0 +1,55 @@
+set_alarm_detection_sensibility:
+  target:
+    entity:
+      integration: ezviz
+      domain: camera
+  fields:
+    level:
+      required: true
+      example: 3
+      default: 3
+      selector:
+        number:
+          min: 1
+          max: 100
+          step: 1
+          mode: box
+    type_value:
+      required: true
+      example: "0"
+      default: "0"
+      selector:
+        select:
+          options:
+            - "0"
+            - "3"
+
+wake_device:
+  target:
+    entity:
+      integration: ezviz
+      domain: camera
+
+save_clip:
+  target:
+    entity:
+      integration: ezviz
+      domain: camera
+  fields:
+    filename:
+      required: true
+      example: "/media/rewind/garden/2026-11-30/101449-motion.mp4"
+      selector:
+        text:
+    since:
+      example: "2026-11-30 10:14:49"
+      selector:
+        datetime:
+    wait:
+      default: 60
+      selector:
+        number:
+          min: 0
+          max: 300
+          unit_of_measurement: s
+          mode: box
