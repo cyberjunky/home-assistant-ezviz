@@ -23,7 +23,7 @@
     "pyezvizapi"
   ],
   "requirements": [
-    "pyezvizapi==2.6.0"
+    "pyezvizapi>=2.6.0"
   ],
   "version": "2026.11.0"
 }
